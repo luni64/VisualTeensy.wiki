@@ -1,4 +1,4 @@
-Welcome to the VisualTeensy wiki!
+# VisualTeensy
 
 ***
 sdg
