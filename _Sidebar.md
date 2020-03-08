@@ -1,10 +1,16 @@
-* [[Home|Home]]
-  * [[Quick Start Guide|QuickStart]]
-  * [[Workflows|Workfolws]]
-    * [[Generate a New Project| GenerateaNewProject]]
-    * [Edit an existing VisualTeensy Project](#EditanexistingVisualTeensyProject)
-    * [Using Libraries](#UsingLibraries)
-    * [Generate Self Contained Projects](#GenerateSelfContainedProjects)
-      * [Freeze the used Compiler](#FreezetheusedCompiler)
-    * [Use the Arduino Builder](#UsetheArduinoBuilder)
-    * [Open an Arduino IDE Project](#OpenanArduinoIDEProject)
+**[HOME](Home)**
+
+**Quick Start Guide**
+- [[Installation]]
+- [[TestProject]]
+- [[Compiling]]
+- [[Uploading]]
+
+**[[Contributing]]**
+- [Development](Contributing-to-development)
+- [Documentation](Contributing-to-documentation)
+- Translations _(coming soon)_
+
+**Legal**
+- [Copyright & license](Copyright-and-license)
+- [[CLA]]
