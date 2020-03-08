@@ -1,15 +1,10 @@
 **[HOME](Home)**
 
-**Quick Start Guide**
-- [Installation](./Quick-Start-Guide.md#Installation)
-- [[TestProject]]
-- [[Compiling]]
-- [[Uploading]]
+**[Quick Start Guide]**
 
-**[[Contributing]]**
-- [Development](Contributing-to-development)
+**[[Workflows]]**
+- [[first]]
 - [Documentation](Contributing-to-documentation)
-- Translations _(coming soon)_
 
 **Legal**
 - [Copyright & license](Copyright-and-license)
