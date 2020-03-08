@@ -1,10 +1,13 @@
 **[HOME](Home)**
 
-**[Quick Start Guide]**
+**[[Quick Start Guide]]**
 
-**[[Workflows]]**
-- [[first]]
-- [Documentation](Contributing-to-documentation)
+**Workflows**
+- [[New Project]]
+- [[Edit Project]]
+- [[Using Libraries]]
+- [[Self Contained Projects]]
+
 
 **Legal**
 - [Copyright & license](Copyright-and-license)
