@@ -1,5 +1,3 @@
-## <a name='QuickStartGuide'></a>Quick Start Guide
-
 For those who want to give VisualTeensy a quick try without reading into the documentation here some instructions:
 
 ### <a name='Installation'></a>Installation

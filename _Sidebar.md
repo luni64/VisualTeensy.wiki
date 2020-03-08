@@ -1,7 +1,7 @@
 **[HOME](Home)**
 
 **Quick Start Guide**
-- [[Installation]|[Quick-Start-Guide#CompilingandUploading]]
+- [Installation](./Quick-Start-Guide.md#Installation)
 - [[TestProject]]
 - [[Compiling]]
 - [[Uploading]]
