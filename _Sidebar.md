@@ -12,5 +12,4 @@
 
 
 **Legal**
-- [Copyright & license](https://github.com/luni64/VisualTeensy/blob/master/LICENSE)
-- [[CLA]]
+- [MIT Licence](https://github.com/luni64/VisualTeensy/blob/master/LICENSE)
