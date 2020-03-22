@@ -1,4 +1,4 @@
-To generate a new project you can simply generate an empty folder and open it with VisualTeensy. (For details, have a look at the [[Quick Start Guide]] and the corresponding video). If you generate the project VisualTeensy will generate the following folders and files in the project directory:
+The easiest way to generate a new project is to simply open an empty folder with VisualTeensy. (For details, have a look at the [[Quick Start Guide]] and the corresponding video). If you save the project, VisualTeensy will generate the following folders and files in the project directory:
 
 ```
  Test
@@ -17,7 +17,7 @@ To generate a new project you can simply generate an empty folder and open it wi
 **Generated files and folders:**
 
 - The  ```src``` folder is the root folder for your source files. All ```*.c```, ```*.cpp``` abd ```*.S``` files in this folder and its subfolders will be compiled and linked by the build system. 
-- ```main.cpp`` This file will be auto generated and contains some example code blinking the built in LED. It is safe to place your code in this file, VisualTeensy will not overwrite it. 
+- `main.cpp`: This file will be auto generated and contains some example code blinking the built in LED. It is safe to place your code in this file, VisualTeensy will not overwrite it. 
 - The ```lib``` folder contains all project libraries you added in VisualTeensy. Shared libraries will not be copied to this folder.
 - The ```c_cpp_properties.json``` contains settings for the intellisense engine. This file will be regenerated every time you update your project with VisualTeensy. 
 - ```tasks.json``` defines the entries in the build menu and the corresponding task.s This file will be regenerated every time you update your project with VisualTeensy. 
