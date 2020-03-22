@@ -2,10 +2,12 @@
 
 **[[Quick Start Guide]]**
 
-**Workflows**
+**Basics**
 - [[New Project | Generate-a-New-Project]]
 - [[Edit Project]]
 - [[Using Libraries]]
+
+**Workflows**
 - [[Self Contained Projects]]
 
 
