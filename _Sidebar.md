@@ -10,5 +10,5 @@
 
 
 **Legal**
-- [Copyright & license](Copyright-and-license)
+- [Copyright & license](https://github.com/luni64/VisualTeensy/blob/master/LICENSE)
 - [[CLA]]
