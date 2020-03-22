@@ -7,8 +7,10 @@
 - [[Edit Project]]
 - [[Using Libraries]]
 
-**Workflows**
+**Advanced**
 - [[Self Contained Projects]]
+- [[Using the Arduino Builder]]
+- [[Open an existing Arduino IDE project]]
 
 
 **Legal**
