@@ -8,10 +8,10 @@
 - [[Using Libraries]]
 
 **Advanced**
-- [[Self Contained Projects]]
-- [[Using the Arduino Builder]]
+- [[Self contained projects]]
+- [[Ino-file support]]
+- [[Using the Arduino builder]]
 - [[Open an existing Arduino IDE project]]
-
 
 **Legal**
 - [MIT Licence](https://github.com/luni64/VisualTeensy/blob/master/LICENSE)
