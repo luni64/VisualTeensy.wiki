@@ -2,7 +2,7 @@ General life experience shows that software that works perfectly today can cause
 
 First you need to activate the expert setup in the Project-Tab which exposes the possibility to freely choose the location of the Hardware Folder (Teensyduino core libraries) and the location of the used compiler.
 
-![BuildSystem](/media/expertSettings.jpg)
+![BuildSystem](https://github.com/luni64/VisualTeensy/blob/master/media/expertSettings.jpg)
 
 This in principle would allow you to freeze the complete toolchain (compiler + Teensyduino) by copying it to your project folder. However, this would certainly be an overkill. Instead, I suggest to setup a toolchain folder containing subfolders for current and historic compilers as well as so far used Teensyduino versions and uploaders like the TyTools or Teensy.exe.
 
