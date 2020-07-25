@@ -46,5 +46,5 @@ Hardware Folder setting to it.
 
 Freezing third party libraries is easy. Every library (except those from the "Shared Library" repository) will be copied to the project folder per default.
 
-![BuildSystem](/media/libraries.jpg)
+![BuildSystem](https://raw.githubusercontent.com/luni64/VisualTeensy/master/media/libraries.jpg)
 
