@@ -6,7 +6,7 @@
 - [[New Project | Generate-a-New-Project]]
 - [[Edit Project]]
 - [[Using Libraries]]
-- [[Developing with vsCode]]
+- [[Developing with VSCode]]
 
 **Advanced**
 - [[Self contained projects]]
