@@ -1,6 +1,8 @@
 For those who want to give VisualTeensy a quick try without spending too much time reading into the documentation here some instructions:
 
 ## Installation
+- Install Arduino and Teensyduino.    
+**Please note:** After a fresh Arduino installation you need to start Arduino at least once and open the library manager (`Sketch | Include Libraries | Manage Libraries`). This will generate `preferences.txt` and `library_index.json` which are required by VisualTeensy. (If you used the Arduino IDE before, you are fine without that step)
 - Install vsCode and the [c/c++ extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools).
 - Download the [latest release](https://github.com/luni64/VisualTeensy/releases/latest) of the VisualTeensy binaries  and unzip in any convenient location.
 - On first startup, VisualTeensy will ask you for an Arduino installation folder. If you provide this information the startup code will fill in the default settings accordingly.
