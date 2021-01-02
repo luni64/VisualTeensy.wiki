@@ -7,6 +7,9 @@ For those who want to give VisualTeensy a quick try without spending too much ti
 - Download the [latest release](https://github.com/luni64/VisualTeensy/releases/latest) of the VisualTeensy binaries  and unzip in any convenient location.
 - On first startup, VisualTeensy will ask you for an Arduino installation folder. If you provide this information the startup code will fill in the default settings accordingly.
 
+**Please note:**    
+VisualTeensy uses `GNU make` as underlying build system. Unfortunately `make` can't handle folder names with spaces. Therefore, VisualTeensy automatically uses the old funny looking "8.3" filenames in makefiles. However, volumes other than `C:` might have disabled that feature. You can work around this by not using folders/filenames with spaces or by enabling the 8.3 functionality. Here a link showing how to achieve this: https://michlstechblog.info/blog/windows-enable-generation-of-8-3-names (thanks @sutaburosu for the link).
+
 ## First test project
 - Generate an empty folder somewhere and name it whatever you like (well, spaces are never a good idea...).
 - Open this folder in VisualTeensy using File->Open and select the settings you need  (i.e. board USB type etc...).
