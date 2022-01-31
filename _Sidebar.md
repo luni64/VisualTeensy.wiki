@@ -13,6 +13,7 @@
 - [[Ino-file support]]
 - [[Using the Arduino builder]]
 - [[Open an existing Arduino IDE project]]
+- [[Integrating the Compiler Explorer|Compiler Explorer]]
 
 **Legal**
 - [MIT Licence](https://github.com/luni64/VisualTeensy/blob/master/LICENSE)
