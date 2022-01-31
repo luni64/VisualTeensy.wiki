@@ -5,5 +5,8 @@ VisualTeensy can generate settings for Matthew Evers [CompilerExplorer extension
 ## Usage
 VisualTeensy automatically creates or appends a workspace settings.json file with the necessary information to run CE. All you need to do is to start the extension with `STRG+SHIFT+p` and select `compiler-explorer: Open Compiler Explorer'. This will open a window showing the disassembly of the active source file editor. The disassembly updates automatically while you type in code. 
 
+Here a video showing the usage: https://youtu.be/6S5EomO1Dy4
+
+
 
 
