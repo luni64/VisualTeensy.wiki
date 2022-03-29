@@ -13,6 +13,8 @@ For those who want to give VisualTeensy a quick try without spending too much ti
  
   Don't forget to add the path to the corresponding loader on the settings page. 
 
+  **IMPORTANT:** Make sure to close the PJRC uploader before you try to upload with another uploader. The PJRC uploader monitors connected Teensies and grabs them when the bootloader is started (usually by pressing the button on the board). If you use another uploader which starts the bootloader, the PJRC bootloader grabs the board and the original bootloader can't proceed. 
+
 **Please note:**    
 VisualTeensy uses `GNU make` as underlying build system. Unfortunately `make` can't handle folder names with spaces. Therefore, VisualTeensy automatically uses the old funny looking "8.3" filenames in makefiles. However, volumes other than `C:` might have disabled that feature. You can work around this by not using folders/filenames with spaces or by enabling the 8.3 functionality. Here a link showing how to achieve this: https://michlstechblog.info/blog/windows-enable-generation-of-8-3-names (thanks @sutaburosu for the link).
 
